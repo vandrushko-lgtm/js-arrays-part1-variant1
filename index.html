@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Управління Студентами</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🎓 Система Управління Студентами</h1>
+    
+    <div class="panel add-panel">
+      <h3>Додати нового студента</h3>
+      <div class="form-row">
+        <input type="text" id="newName" placeholder="Ім'я та Прізвище">
+        <input type="number" id="newAge" placeholder="Вік">
+        <input type="number" id="newGrade" placeholder="Бал (0-100)">
+        <input type="text" id="newFaculty" placeholder="Факультет (напр. IT)">
+        <button id="addBtn" class="btn primary">➕ Додати</button>
+      </div>
+    </div>
+
+    <div class="panel control-panel">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Пошук за ім'ям...">
+        <button id="searchBtn" class="btn">🔍 Знайти</button>
+      </div>
+      <div class="action-buttons">
+        <button id="showAllBtn" class="btn">📋 Всі студенти</button>
+        <button id="filterBtn" class="btn outline">🎯 Фільтр (Бал > 80)</button>
+        <button id="sortBtn" class="btn outline">🔀 Сортувати за балом (Топ)</button>
+        <button id="statsBtn" class="btn warning">📊 Статистика</button>
+      </div>
+    </div>
+
+    <div class="output-window">
+      <pre id="output">Завантаження системи... Готово!</pre>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
